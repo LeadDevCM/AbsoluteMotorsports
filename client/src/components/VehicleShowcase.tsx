@@ -1,10 +1,10 @@
 import { Card, CardContent } from "@/components/ui/card";
-import canamImage1 from "@assets/stock_images/can-am_side-by-side__0239b055.jpg";
-import canamImage2 from "@assets/stock_images/can-am_side-by-side__f77e5749.jpg";
-import hondaImage1 from "@assets/stock_images/honda_sxs_side-by-si_6d09b0a0.jpg";
-import hondaImage2 from "@assets/stock_images/honda_sxs_side-by-si_eaeea3c3.jpg";
-import polarisImage1 from "@assets/stock_images/polaris_rzr_sxs_utv__79b760ea.jpg";
-import polarisImage2 from "@assets/stock_images/polaris_rzr_sxs_utv__f567f397.jpg";
+import canamImage1 from "@assets/stock_images/can-am_maverick_utv__ce5855f2.jpg";
+import canamImage2 from "@assets/stock_images/can-am_maverick_utv__49d677a2.jpg";
+import hondaImage1 from "@assets/stock_images/honda_pioneer_utv_ut_87b0c9f9.jpg";
+import hondaImage2 from "@assets/stock_images/honda_pioneer_utv_ut_27355fb8.jpg";
+import polarisImage1 from "@assets/stock_images/polaris_rzr_side-by-_b80b5b75.jpg";
+import polarisImage2 from "@assets/stock_images/polaris_rzr_side-by-_23a19775.jpg";
 
 interface VehicleType {
   brand: string;

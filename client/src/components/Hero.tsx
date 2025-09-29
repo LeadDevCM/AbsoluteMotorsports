@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Phone, MapPin, Clock } from "lucide-react";
-import polarisHeroImage from "@assets/stock_images/polaris_rzr_sxs_utv__f567f397.jpg";
+import polarisHeroImage from "@assets/stock_images/polaris_rzr_side-by-_f365449a.jpg";
 
 export default function Hero() {
   const handleScheduleService = () => {
