@@ -354,4 +354,8 @@
   .bg-black\/70 {
     background-color: rgba(0, 0, 0, 0.55);
   }
+
+  .bg-background\/85 {
+    background-color: hsla(0, 0%, 33%, 0.66);
+  }
 }

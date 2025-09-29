@@ -124,10 +124,10 @@ export default function ServicesGrid() {
       <div className="relative z-10 container mx-auto max-w-6xl">
         {/* Section header */}
         <div className="text-center space-y-4 mb-12">
-          <h2 className="text-3xl font-semibold text-foreground">
+          <h2 className="text-3xl font-semibold text-white">
             Complete SXS & UTV Services
           </h2>
-          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-lg text-white/90 max-w-3xl mx-auto">
             From routine maintenance to major repairs, we provide comprehensive service 
             for all makes and models of side-by-sides and utility vehicles.
           </p>
@@ -165,11 +165,11 @@ export default function ServicesGrid() {
         </div>
 
         {/* Bottom CTA */}
-        <div className="text-center mt-12 p-8 rounded-lg bg-muted/40">
-          <h3 className="text-xl font-medium text-foreground mb-2">
+        <div className="text-center mt-12 p-8 rounded-lg bg-white/90 backdrop-blur-sm">
+          <h3 className="text-xl font-medium text-gray-800 mb-2">
             Don't see what you need?
           </h3>
-          <p className="text-muted-foreground mb-4">
+          <p className="text-gray-700 mb-4">
             We service all aspects of SXS and UTV maintenance and repair. 
             Contact us to discuss your specific needs.
           </p>
