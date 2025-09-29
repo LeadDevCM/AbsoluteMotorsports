@@ -1,0 +1,9 @@
+This folder is ready for your custom vehicle images.
+
+Please add your images with these exact filenames:
+- hero-vehicle.jpg (for the main hero section)
+- canam-1.jpg and canam-2.jpg (Can-Am vehicles)  
+- honda-1.jpg and honda-2.jpg (Honda vehicles)
+- polaris-1.jpg and polaris-2.jpg (Polaris vehicles)
+
+The website code is already configured to use these images once you upload them.

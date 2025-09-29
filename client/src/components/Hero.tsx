@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Phone, MapPin, Clock } from "lucide-react";
-import polarisHeroImage from "@assets/stock_images/polaris_rzr_side-by-_f365449a.jpg";
+// Import custom hero vehicle image - replace with your own
+import heroVehicleImage from "@assets/custom_images/hero-vehicle.jpg";
 
 export default function Hero() {
   const handleScheduleService = () => {
@@ -76,8 +77,8 @@ export default function Hero() {
           <div className="space-y-6">
             <div className="relative rounded-xl overflow-hidden">
               <img 
-                src={polarisHeroImage} 
-                alt="Polaris SXS UTV off-road vehicle" 
+                src={heroVehicleImage} 
+                alt="SXS UTV off-road vehicle serviced by Absolute Motorsports" 
                 className="w-full h-80 object-cover"
                 data-testid="img-hero-vehicle"
               />
