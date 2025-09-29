@@ -46,7 +46,7 @@ const vehicles: VehicleType[] = [
     description: "Durable machines built to handle tough jobs and trails"
   },
   {
-    brand: "Polaris", 
+    brand: "Can-Am", 
     model: "Adventure Ready",
     image: polarisImage2,
     description: "Built to conquer challenging terrain with confidence"
