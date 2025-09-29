@@ -3,6 +3,7 @@ import Banner from "@/components/Banner";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ThemeToggle from "@/components/ThemeToggle";
+import MobileCTABar from "@/components/MobileCTABar";
 
 interface PageLayoutProps {
   children: ReactNode;
@@ -24,12 +25,15 @@ export default function PageLayout({ children, showBanner = true }: PageLayoutPr
       {showBanner && <Banner />}
       
       {/* Main content */}
-      <main>
+      <main className="pb-16 md:pb-0">
         {children}
       </main>
       
       {/* Footer */}
       <Footer />
+      
+      {/* Mobile sticky CTA bar */}
+      <MobileCTABar />
     </div>
   );
 }

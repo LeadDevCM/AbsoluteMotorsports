@@ -10,8 +10,8 @@ export default function Home() {
     <PageLayout showBanner={true}>
       <VehicleShowcase />
       <ServicesGrid />
-      <ServiceAreas />
       <ScheduleService />
+      <ServiceAreas />
       <ContactSection />
     </PageLayout>
   );
