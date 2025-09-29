@@ -58,6 +58,25 @@ export default function VehicleShowcase() {
     console.log(`Vehicle clicked: ${brand} ${model}`);
   };
 
+  const getBrandColors = (brand: string) => {
+    switch (brand) {
+      case "Can-Am":
+        return "bg-yellow-500 text-black border-yellow-500";
+      case "Honda":
+        return "bg-red-600 text-white border-red-600";
+      case "Polaris":
+        return "bg-blue-600 text-white border-blue-600";
+      case "Kawasaki":
+        return "bg-green-600 text-white border-green-600";
+      case "Yamaha":
+        return "bg-purple-600 text-white border-purple-600";
+      case "Arctic Cat":
+        return "bg-orange-600 text-white border-orange-600";
+      default:
+        return "bg-gray-500 text-white border-gray-500";
+    }
+  };
+
   return (
     <section className="py-16 px-4 bg-muted/10">
       <div className="container mx-auto max-w-6xl">
@@ -115,11 +134,11 @@ export default function VehicleShowcase() {
           <h3 className="text-xl font-medium text-foreground mb-8">
             Authorized Service for All Major Brands
           </h3>
-          <div className="flex flex-wrap justify-center items-center gap-8 opacity-70">
+          <div className="flex flex-wrap justify-center items-center gap-6">
             {["Can-Am", "Honda", "Polaris", "Kawasaki", "Yamaha", "Arctic Cat"].map((brand) => (
               <div 
                 key={brand} 
-                className="px-4 py-2 text-sm font-medium text-muted-foreground border border-border/50 rounded-lg"
+                className={`px-4 py-2 text-sm font-medium rounded-lg transition-transform hover:scale-105 ${getBrandColors(brand)}`}
                 data-testid={`brand-badge-${brand.toLowerCase().replace(' ', '-')}`}
               >
                 {brand}
