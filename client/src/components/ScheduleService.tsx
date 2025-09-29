@@ -20,7 +20,7 @@ export default function ScheduleService() {
       }}
     >
       {/* Dark overlay for text visibility */}
-      <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/70" />
+      <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/40 to-black/50" />
       
       {/* Content */}
       <div className="relative container mx-auto max-w-4xl">

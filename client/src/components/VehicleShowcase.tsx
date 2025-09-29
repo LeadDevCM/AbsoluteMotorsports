@@ -78,14 +78,14 @@ export default function VehicleShowcase() {
   };
 
   return (
-    <section className="py-16 px-4 bg-muted/10">
+    <section className="py-16 px-4" style={{ backgroundColor: 'rgb(224, 199, 166)' }}>
       <div className="container mx-auto max-w-6xl">
         {/* Section header */}
         <div className="text-center space-y-4 mb-12">
-          <h2 className="text-3xl font-semibold text-foreground">
+          <h2 className="text-3xl font-semibold text-gray-800">
             Vehicles We Service
           </h2>
-          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-lg text-gray-700 max-w-3xl mx-auto">
             From sport performance to utility workhorses, we service all makes and models 
             of side-by-sides and UTVs with expert care and genuine parts.
           </p>
