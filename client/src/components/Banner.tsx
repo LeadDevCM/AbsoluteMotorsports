@@ -18,8 +18,8 @@ export default function Banner() {
       style={{ backgroundImage: `url(${bannerBackground})` }}
       data-testid="banner-section"
     >
-      {/* Dark overlay for text visibility */}
-      <div className="absolute inset-0 bg-black/70"></div>
+      {/* Lighter overlay for text visibility while showing more of the background image */}
+      <div className="absolute inset-0 bg-black/40"></div>
       
       {/* Banner content */}
       <div className="relative z-10">
