@@ -1,5 +1,6 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import VehicleShowcase from "@/components/VehicleShowcase";
 import ServicesGrid from "@/components/ServicesGrid";
 import ServiceAreas from "@/components/ServiceAreas";
 import ContactSection from "@/components/ContactSection";
@@ -17,6 +18,7 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
+        <VehicleShowcase />
         <ServicesGrid />
         <ServiceAreas />
         <ContactSection />

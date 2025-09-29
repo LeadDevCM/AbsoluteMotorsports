@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Phone, MapPin, Clock } from "lucide-react";
+import polarisHeroImage from "@assets/stock_images/polaris_rzr_sxs_utv__f567f397.jpg";
 
 export default function Hero() {
   const handleScheduleService = () => {
@@ -71,28 +72,33 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Right content - Service highlights */}
+          {/* Right content - Hero image with overlays */}
           <div className="space-y-6">
-            <div className="grid gap-4">
-              <div className="p-6 rounded-lg bg-card border border-card-border hover-elevate">
-                <h3 className="font-medium text-card-foreground mb-2">All Makes & Models</h3>
-                <p className="text-sm text-muted-foreground">
-                  Polaris, Can-Am, Kawasaki, Honda, Yamaha, and more
-                </p>
-              </div>
+            <div className="relative rounded-xl overflow-hidden">
+              <img 
+                src={polarisHeroImage} 
+                alt="Polaris SXS UTV off-road vehicle" 
+                className="w-full h-80 object-cover"
+                data-testid="img-hero-vehicle"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent" />
               
-              <div className="p-6 rounded-lg bg-card border border-card-border hover-elevate">
-                <h3 className="font-medium text-card-foreground mb-2">Complete Service</h3>
-                <p className="text-sm text-muted-foreground">
-                  From routine maintenance to major repairs and custom installations
-                </p>
-              </div>
-              
-              <div className="p-6 rounded-lg bg-card border border-card-border hover-elevate">
-                <h3 className="font-medium text-card-foreground mb-2">Local Experts</h3>
-                <p className="text-sm text-muted-foreground">
-                  Utah terrain specialists serving three counties
-                </p>
+              {/* Floating service highlights */}
+              <div className="absolute bottom-6 left-6 right-6 space-y-3">
+                <div className="flex items-center space-x-3 p-3 rounded-lg bg-white/95 backdrop-blur-sm border border-white/20">
+                  <div className="w-2 h-2 bg-success-green rounded-full"></div>
+                  <span className="text-sm font-medium text-gray-800">Expert Utah Terrain Knowledge</span>
+                </div>
+                
+                <div className="flex items-center space-x-3 p-3 rounded-lg bg-white/95 backdrop-blur-sm border border-white/20">
+                  <div className="w-2 h-2 bg-action-red rounded-full"></div>
+                  <span className="text-sm font-medium text-gray-800">All Makes & Models Serviced</span>
+                </div>
+                
+                <div className="flex items-center space-x-3 p-3 rounded-lg bg-white/95 backdrop-blur-sm border border-white/20">
+                  <div className="w-2 h-2 bg-warning-orange rounded-full"></div>
+                  <span className="text-sm font-medium text-gray-800">Emergency Service Available</span>
+                </div>
               </div>
             </div>
           </div>
