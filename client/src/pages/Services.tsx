@@ -6,7 +6,7 @@ import { Phone } from "lucide-react";
 
 export default function Services() {
   const handleContactUs = () => {
-    window.location.href = 'tel:(435) 865-9300';
+    window.location.href = 'tel:(435) 586-9200';
   };
 
   return (
@@ -87,7 +87,7 @@ export default function Services() {
             data-testid="button-contact"
           >
             <Phone className="h-4 w-4 mr-2" />
-            Call (435) 865-9300
+            Call (435) 586-9200
           </Button>
         </div>
       </div>

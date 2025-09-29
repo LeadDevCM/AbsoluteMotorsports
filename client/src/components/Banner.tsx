@@ -9,7 +9,7 @@ export default function Banner() {
   };
 
   const handleCallNow = () => {
-    window.location.href = 'tel:(435) 865-9300';
+    window.location.href = 'tel:(435) 586-9200';
   };
 
   return (
@@ -46,7 +46,7 @@ export default function Banner() {
                 <div className="flex items-center justify-center lg:justify-start gap-2">
                   <Phone className="w-5 h-5 text-white" />
                   <span className="text-white font-medium text-lg" data-testid="text-phone">
-                    (435) 865-9300
+                    (435) 586-9200
                   </span>
                 </div>
                 
@@ -60,7 +60,7 @@ export default function Banner() {
                 <div className="flex items-center justify-center lg:justify-start gap-2">
                   <Clock className="w-5 h-5 text-white" />
                   <span className="text-white font-medium" data-testid="text-hours">
-                    Mon-Sat 8AM-6PM
+                    Mon-Fri: 8AM-6PM | Sat: 8AM-4PM
                   </span>
                 </div>
               </div>

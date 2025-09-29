@@ -6,7 +6,7 @@ import scheduleServiceBg from "@assets/images-11_1759171074556.jpeg";
 export default function ScheduleService() {
   const handleScheduleClick = () => {
     // In a real app, this would open a booking form or redirect to scheduling
-    window.location.href = "tel:+1-435-555-0123";
+    window.location.href = "tel:+1-435-586-9200";
   };
 
   return (
@@ -49,7 +49,7 @@ export default function ScheduleService() {
                 </div>
                 <div>
                   <h3 className="text-white font-semibold text-lg">Call Today</h3>
-                  <p className="text-white/80">(435) 555-0123</p>
+                  <p className="text-white/80">(435) 586-9200</p>
                 </div>
               </CardContent>
             </Card>
@@ -104,11 +104,11 @@ export default function ScheduleService() {
                   variant="outline"
                   size="lg"
                   className="w-full bg-white/10 hover:bg-white/20 text-white border-white/30 backdrop-blur-sm text-lg py-6"
-                  onClick={() => window.location.href = "tel:+1-435-555-0123"}
+                  onClick={() => window.location.href = "tel:+1-435-586-9200"}
                   data-testid="button-call-now"
                 >
                   <Phone className="w-5 h-5 mr-2" />
-                  Call (435) 555-0123
+                  Call (435) 586-9200
                 </Button>
               </div>
             </div>

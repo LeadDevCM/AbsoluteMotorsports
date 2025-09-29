@@ -49,7 +49,7 @@ export default function NotFound() {
             {/* Quick contact info */}
             <div className="pt-8 space-y-2 text-muted-foreground">
               <p>Need immediate assistance?</p>
-              <p className="font-medium text-foreground">Call us at (435) 865-9300</p>
+              <p className="font-medium text-foreground">Call us at (435) 586-9200</p>
             </div>
           </div>
         </div>
