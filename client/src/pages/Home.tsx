@@ -16,10 +16,9 @@ export default function Home() {
         <ThemeToggle />
       </div>
       
-      <Banner />
       <Header />
       <main>
-        <Hero />
+        <Banner />
         <VehicleShowcase />
         <ServicesGrid />
         <ServiceAreas />
