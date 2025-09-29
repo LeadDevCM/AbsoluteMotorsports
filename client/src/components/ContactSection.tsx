@@ -77,14 +77,14 @@ export default function ContactSection() {
   };
 
   return (
-    <section className="py-16 px-4 bg-background" id="contact">
+    <section className="py-16 px-4" style={{ backgroundColor: 'rgb(224, 199, 166)' }} id="contact">
       <div className="container mx-auto max-w-6xl">
         {/* Section header */}
         <div className="text-center space-y-4 mb-12">
-          <h2 className="text-3xl font-semibold text-foreground">
+          <h2 className="text-3xl font-semibold text-gray-800">
             Contact Us
           </h2>
-          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-lg text-gray-700 max-w-3xl mx-auto">
             Ready to get your SXS or UTV serviced? Contact us today to schedule an appointment 
             or get a quote for your specific needs.
           </p>
