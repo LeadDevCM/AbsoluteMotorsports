@@ -46,9 +46,20 @@ export default function Header({ onMenuToggle, isMenuOpen = false }: HeaderProps
           </a>
         </nav>
 
-        {/* Phone Number & Mobile Menu */}
-        <div className="flex items-center space-x-2">
-          <div className="hidden sm:flex items-center space-x-2 text-sm text-white font-medium">
+        {/* CTA Button, Phone Number & Mobile Menu */}
+        <div className="flex items-center space-x-4">
+          <Button
+            variant="outline"
+            size="sm"
+            className="hidden lg:flex border-action-red text-action-red hover:bg-action-red hover:text-white backdrop-blur-sm bg-white/10"
+            onClick={() => window.location.href = 'tel:(435) 586-9200'}
+            data-testid="button-header-cta"
+          >
+            <Phone className="h-4 w-4 mr-2" />
+            Call Now
+          </Button>
+          
+          <div className="hidden sm:flex lg:hidden items-center space-x-2 text-sm text-white font-medium">
             <Phone className="h-4 w-4" />
             <span data-testid="text-phone">(435) 586-9200</span>
           </div>
@@ -82,9 +93,17 @@ export default function Header({ onMenuToggle, isMenuOpen = false }: HeaderProps
             <a href="#contact" className="text-white/80 hover:text-white transition-colors" data-testid="link-mobile-contact">
               Contact
             </a>
-            <div className="flex items-center space-x-2 text-sm text-white font-medium pt-2 border-t border-white/20">
-              <Phone className="h-4 w-4" />
-              <span data-testid="text-mobile-phone">(435) 586-9200</span>
+            <div className="pt-2 border-t border-white/20 space-y-3">
+              <Button
+                variant="outline"
+                size="sm"
+                className="w-full border-action-red text-action-red hover:bg-action-red hover:text-white backdrop-blur-sm bg-white/10"
+                onClick={() => window.location.href = 'tel:(435) 586-9200'}
+                data-testid="button-mobile-header-cta"
+              >
+                <Phone className="h-4 w-4 mr-2" />
+                Call (435) 586-9200
+              </Button>
             </div>
           </nav>
         </div>
