@@ -68,6 +68,18 @@
 
   --destructive-foreground: 0 20% 95%;
 
+  --action-red: 0 85% 55%;
+
+  --action-red-foreground: 0 20% 95%;
+
+  --success-green: 142 76% 36%;
+
+  --success-green-foreground: 0 0% 98%;
+
+  --warning-orange: 24 95% 53%;
+
+  --warning-orange-foreground: 0 0% 98%;
+
   --input: 220 15% 78%;
   --ring: 220 85% 25%;
   --chart-1: 220 85% 25%;
@@ -185,6 +197,18 @@
   --destructive: 0 85% 55%;
 
   --destructive-foreground: 0 20% 95%;
+
+  --action-red: 0 85% 60%;
+
+  --action-red-foreground: 0 20% 95%;
+
+  --success-green: 142 76% 45%;
+
+  --success-green-foreground: 0 0% 98%;
+
+  --warning-orange: 24 95% 58%;
+
+  --warning-orange-foreground: 0 0% 98%;
 
   --input: 220 12% 32%;
   --ring: 220 85% 25%;

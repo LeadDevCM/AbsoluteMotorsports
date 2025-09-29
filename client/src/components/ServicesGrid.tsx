@@ -128,8 +128,8 @@ export default function ServicesGrid() {
               >
                 <CardHeader className="pb-4">
                   <div className="flex items-center space-x-3">
-                    <div className="p-2 rounded-lg bg-primary/10">
-                      <IconComponent className="h-5 w-5 text-primary" />
+                    <div className="p-2 rounded-lg bg-action-red/10">
+                      <IconComponent className="h-5 w-5 text-action-red" />
                     </div>
                     <CardTitle className="text-base text-card-foreground">
                       {service.title}
@@ -157,7 +157,7 @@ export default function ServicesGrid() {
           </p>
           <a 
             href="#contact" 
-            className="text-primary hover:underline font-medium"
+            className="text-action-red hover:underline font-medium"
             data-testid="link-custom-service"
           >
             Get a custom quote →

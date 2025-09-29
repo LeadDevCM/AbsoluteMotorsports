@@ -96,8 +96,8 @@ export default function ContactSection() {
             <Card>
               <CardContent className="p-6">
                 <div className="flex items-start space-x-4">
-                  <div className="p-2 rounded-lg bg-primary/10 flex-shrink-0">
-                    <Phone className="h-5 w-5 text-primary" />
+                  <div className="p-2 rounded-lg bg-action-red/10 flex-shrink-0">
+                    <Phone className="h-5 w-5 text-action-red" />
                   </div>
                   <div>
                     <h3 className="font-medium text-card-foreground mb-1">Call Us</h3>
@@ -120,8 +120,8 @@ export default function ContactSection() {
             <Card>
               <CardContent className="p-6">
                 <div className="flex items-start space-x-4">
-                  <div className="p-2 rounded-lg bg-primary/10 flex-shrink-0">
-                    <Clock className="h-5 w-5 text-primary" />
+                  <div className="p-2 rounded-lg bg-warning-orange/10 flex-shrink-0">
+                    <Clock className="h-5 w-5 text-warning-orange" />
                   </div>
                   <div>
                     <h3 className="font-medium text-card-foreground mb-1">Business Hours</h3>
@@ -138,8 +138,8 @@ export default function ContactSection() {
             <Card>
               <CardContent className="p-6">
                 <div className="flex items-start space-x-4">
-                  <div className="p-2 rounded-lg bg-primary/10 flex-shrink-0">
-                    <MapPin className="h-5 w-5 text-primary" />
+                  <div className="p-2 rounded-lg bg-success-green/10 flex-shrink-0">
+                    <MapPin className="h-5 w-5 text-success-green" />
                   </div>
                   <div>
                     <h3 className="font-medium text-card-foreground mb-1">Location</h3>
@@ -166,7 +166,7 @@ export default function ContactSection() {
             <Card>
               <CardHeader>
                 <CardTitle className="flex items-center space-x-2">
-                  <Mail className="h-5 w-5 text-primary" />
+                  <Mail className="h-5 w-5 text-action-red" />
                   <span>Service Request Form</span>
                 </CardTitle>
               </CardHeader>
@@ -274,7 +274,7 @@ export default function ContactSection() {
 
                   <Button 
                     type="submit" 
-                    className="w-full"
+                    className="w-full bg-action-red text-action-red-foreground hover:bg-action-red/90"
                     disabled={isSubmitting}
                     data-testid="button-submit-form"
                   >

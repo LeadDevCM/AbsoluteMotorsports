@@ -55,11 +55,11 @@ export default function ServiceAreas() {
             >
               <CardHeader className="pb-4">
                 <CardTitle className="flex items-center space-x-2 text-card-foreground">
-                  <MapPin className="h-5 w-5 text-primary" />
+                  <MapPin className="h-5 w-5 text-success-green" />
                   <span>{area.name}</span>
                 </CardTitle>
                 <div className="flex items-center space-x-2 text-sm text-muted-foreground">
-                  <Clock className="h-4 w-4" />
+                  <Clock className="h-4 w-4 text-warning-orange" />
                   <span data-testid={`text-drive-time-${area.name.toLowerCase().replace(' ', '-')}`}>
                     {area.driveTime} from Enoch
                   </span>
@@ -89,8 +89,8 @@ export default function ServiceAreas() {
         <div className="grid md:grid-cols-2 gap-6">
           <div className="p-6 rounded-lg bg-card border border-card-border">
             <div className="flex items-start space-x-4">
-              <div className="p-2 rounded-lg bg-primary/10 flex-shrink-0">
-                <Truck className="h-5 w-5 text-primary" />
+              <div className="p-2 rounded-lg bg-action-red/10 flex-shrink-0">
+                <Truck className="h-5 w-5 text-action-red" />
               </div>
               <div>
                 <h3 className="font-medium text-card-foreground mb-2">Pickup & Delivery</h3>
@@ -104,8 +104,8 @@ export default function ServiceAreas() {
 
           <div className="p-6 rounded-lg bg-card border border-card-border">
             <div className="flex items-start space-x-4">
-              <div className="p-2 rounded-lg bg-primary/10 flex-shrink-0">
-                <MapPin className="h-5 w-5 text-primary" />
+              <div className="p-2 rounded-lg bg-success-green/10 flex-shrink-0">
+                <MapPin className="h-5 w-5 text-success-green" />
               </div>
               <div>
                 <h3 className="font-medium text-card-foreground mb-2">Shop Location</h3>

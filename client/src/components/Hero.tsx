@@ -52,7 +52,7 @@ export default function Hero() {
               <Button
                 onClick={handleScheduleService}
                 size="lg"
-                className="flex-1 sm:flex-none"
+                className="flex-1 sm:flex-none bg-action-red text-action-red-foreground hover:bg-action-red/90"
                 data-testid="button-schedule-service"
               >
                 Schedule Service
@@ -62,7 +62,7 @@ export default function Hero() {
                 onClick={handleCallNow}
                 variant="outline"
                 size="lg"
-                className="flex-1 sm:flex-none"
+                className="flex-1 sm:flex-none border-action-red text-action-red hover:bg-action-red hover:text-action-red-foreground"
                 data-testid="button-call-now"
               >
                 <Phone className="h-4 w-4 mr-2" />
