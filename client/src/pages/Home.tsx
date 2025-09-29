@@ -1,3 +1,4 @@
+import Banner from "@/components/Banner";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import VehicleShowcase from "@/components/VehicleShowcase";
@@ -15,6 +16,7 @@ export default function Home() {
         <ThemeToggle />
       </div>
       
+      <Banner />
       <Header />
       <main>
         <Hero />
