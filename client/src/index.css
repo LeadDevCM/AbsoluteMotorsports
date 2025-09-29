@@ -349,4 +349,9 @@
   .border.hover-elevate:not(.no-hover-interaction-elevate)::after {
     inset: -1px;
   }
+
+  /* Custom overlay opacity override */
+  .bg-black\/70 {
+    background-color: rgba(0, 0, 0, 0.55);
+  }
 }
