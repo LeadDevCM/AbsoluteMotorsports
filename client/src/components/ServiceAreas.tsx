@@ -1,5 +1,6 @@
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 import { MapPin, Clock, Truck } from "lucide-react";
+import serviceAreaMap from "@assets/custom_images/service-area-map.jpg";
 
 interface County {
   name: string;
@@ -31,14 +32,20 @@ export default function ServiceAreas() {
   };
 
   return (
-    <section className="py-16 px-4 bg-muted/20" id="areas">
-      <div className="container mx-auto max-w-6xl">
+    <section 
+      className="relative py-16 px-4 bg-cover bg-center bg-no-repeat" 
+      style={{ backgroundImage: `url(${serviceAreaMap})` }}
+      id="areas"
+    >
+      {/* Dark overlay for text visibility */}
+      <div className="absolute inset-0 bg-black/70"></div>
+      <div className="relative container mx-auto max-w-6xl">
         {/* Section header */}
         <div className="text-center space-y-4 mb-12">
-          <h2 className="text-3xl font-semibold text-foreground">
+          <h2 className="text-3xl font-semibold text-white">
             Service Areas
           </h2>
-          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-lg text-white/90 max-w-3xl mx-auto">
             Based in Enoch, Utah, we proudly serve customers across three counties 
             with reliable pickup and delivery services available.
           </p>
@@ -49,7 +56,7 @@ export default function ServiceAreas() {
           {serviceAreas.map((area) => (
             <Card 
               key={area.name}
-              className="hover-elevate cursor-pointer"
+              className="hover-elevate cursor-pointer bg-white/95 backdrop-blur-sm border-white/20"
               onClick={() => handleAreaClick(area.name)}
               data-testid={`card-area-${area.name.toLowerCase().replace(' ', '-')}`}
             >
@@ -87,14 +94,14 @@ export default function ServiceAreas() {
 
         {/* Service options */}
         <div className="grid md:grid-cols-2 gap-6">
-          <div className="p-6 rounded-lg bg-card border border-card-border">
+          <div className="p-6 rounded-lg bg-white/95 backdrop-blur-sm border border-white/20">
             <div className="flex items-start space-x-4">
               <div className="p-2 rounded-lg bg-action-red/10 flex-shrink-0">
                 <Truck className="h-5 w-5 text-action-red" />
               </div>
               <div>
-                <h3 className="font-medium text-card-foreground mb-2">Pickup & Delivery</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">
+                <h3 className="font-medium text-gray-800 mb-2">Pickup & Delivery</h3>
+                <p className="text-sm text-gray-700 leading-relaxed">
                   We offer convenient pickup and delivery service throughout our coverage areas. 
                   Schedule ahead or call for emergency pickup when your vehicle breaks down.
                 </p>
@@ -102,18 +109,18 @@ export default function ServiceAreas() {
             </div>
           </div>
 
-          <div className="p-6 rounded-lg bg-card border border-card-border">
+          <div className="p-6 rounded-lg bg-white/95 backdrop-blur-sm border border-white/20">
             <div className="flex items-start space-x-4">
               <div className="p-2 rounded-lg bg-success-green/10 flex-shrink-0">
                 <MapPin className="h-5 w-5 text-success-green" />
               </div>
               <div>
-                <h3 className="font-medium text-card-foreground mb-2">Shop Location</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">
+                <h3 className="font-medium text-gray-800 mb-2">Shop Location</h3>
+                <p className="text-sm text-gray-700 leading-relaxed">
                   Centrally located in Enoch, Utah for easy access from all service areas. 
                   Modern facility equipped with the latest diagnostic and repair equipment.
                 </p>
-                <p className="text-sm text-primary font-medium mt-2" data-testid="text-shop-address">
+                <p className="text-sm text-action-red font-medium mt-2" data-testid="text-shop-address">
                   123 Service Center Dr, Enoch, UT 84721
                 </p>
               </div>
