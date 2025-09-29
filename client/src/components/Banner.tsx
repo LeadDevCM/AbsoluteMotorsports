@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Phone, MapPin, Clock } from "lucide-react";
 import bannerBackground from "@assets/custom_images/banner-background.jpg";
-import heroVehicleImage from "@assets/custom_images/hero-vehicle.jpg";
+import serviceAreaMap from "@assets/custom_images/service-area-map.jpg";
 
 export default function Banner() {
   const handleScheduleService = () => {
@@ -88,14 +88,14 @@ export default function Banner() {
               </div>
             </div>
 
-            {/* Right content - Hero image with overlays */}
+            {/* Right content - Service area map with overlays */}
             <div className="space-y-6">
               <div className="relative rounded-xl overflow-hidden">
                 <img 
-                  src={heroVehicleImage} 
-                  alt="SXS UTV off-road vehicle serviced by Absolute Motorsports" 
+                  src={serviceAreaMap} 
+                  alt="Utah service area map showing Iron County, Beaver County, and Washington County" 
                   className="w-full h-80 object-cover"
-                  data-testid="img-hero-vehicle"
+                  data-testid="img-service-area-map"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent" />
                 
