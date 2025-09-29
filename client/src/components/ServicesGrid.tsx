@@ -13,6 +13,7 @@ import {
   Wind,
   CheckCircle
 } from "lucide-react";
+import servicesBackground from "@assets/custom_images/services-background.jpg";
 
 interface Service {
   id: string;
@@ -102,8 +103,25 @@ export default function ServicesGrid() {
   };
 
   return (
-    <section className="py-16 px-4 bg-background" id="services">
-      <div className="container mx-auto max-w-6xl">
+    <section 
+      className="relative py-16 px-4 bg-cover bg-center bg-no-repeat" 
+      style={{ 
+        backgroundImage: `url(${servicesBackground})`,
+        filter: 'blur(0px)'
+      }}
+      id="services"
+    >
+      {/* Background blur and overlay */}
+      <div className="absolute inset-0" style={{ 
+        backgroundImage: `url(${servicesBackground})`,
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+        backgroundRepeat: 'no-repeat',
+        filter: 'blur(2px)'
+      }}></div>
+      <div className="absolute inset-0 bg-background/85"></div>
+      
+      <div className="relative z-10 container mx-auto max-w-6xl">
         {/* Section header */}
         <div className="text-center space-y-4 mb-12">
           <h2 className="text-3xl font-semibold text-foreground">
