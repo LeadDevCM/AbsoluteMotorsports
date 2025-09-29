@@ -44,26 +44,51 @@ export default function ContactSection() {
     
     setIsSubmitting(true);
     
-    // Simulate form submission
-    setTimeout(() => {
-      setIsSubmitting(false);
+    try {
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(formData),
+      });
+
+      const result = await response.json();
+
+      if (response.ok) {
+        toast({
+          title: "Request Submitted Successfully!",
+          description: "We'll contact you within 24 hours to schedule your service.",
+        });
+        
+        // Reset form
+        setFormData({
+          name: '',
+          email: '',
+          phone: '',
+          serviceType: '',
+          vehicleMake: '',
+          vehicleModel: '',
+          vehicleYear: '',
+          message: ''
+        });
+      } else {
+        toast({
+          title: "Submission Failed",
+          description: result.error || "Please try again or call us directly.",
+          variant: "destructive",
+        });
+      }
+    } catch (error) {
+      console.error('Contact form error:', error);
       toast({
-        title: "Request Submitted",
-        description: "We'll contact you within 24 hours to schedule your service.",
+        title: "Connection Error",
+        description: "Please check your connection and try again, or call us directly.",
+        variant: "destructive",
       });
-      
-      // Reset form
-      setFormData({
-        name: '',
-        email: '',
-        phone: '',
-        serviceType: '',
-        vehicleMake: '',
-        vehicleModel: '',
-        vehicleYear: '',
-        message: ''
-      });
-    }, 1500);
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const handleCallClick = () => {
