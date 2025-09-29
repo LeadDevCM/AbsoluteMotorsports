@@ -8,13 +8,13 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-muted/40 border-t">
+    <footer className="bg-black border-t border-white/20">
       <div className="container mx-auto px-4 py-12">
         <div className="grid md:grid-cols-4 gap-8">
           {/* Company info */}
           <div className="space-y-4">
-            <h3 className="text-lg font-semibold text-foreground">Absolute Motorsports</h3>
-            <p className="text-sm text-muted-foreground">
+            <h3 className="text-lg font-semibold text-white">Absolute Motorsports</h3>
+            <p className="text-sm text-white">
               Professional SXS and UTV service for all makes and models. 
               Serving Utah's Iron, Beaver, and Washington Counties.
             </p>
@@ -84,7 +84,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom section */}
-        <div className="border-t mt-8 pt-8">
+        <div className="border-t border-white/20 mt-8 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-sm text-muted-foreground" data-testid="text-copyright">
               © {currentYear} Absolute Motorsports. All rights reserved.

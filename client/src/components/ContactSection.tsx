@@ -82,7 +82,7 @@ export default function ContactSection() {
         {/* Section header */}
         <div className="text-center space-y-4 mb-12">
           <h2 className="text-3xl font-semibold text-foreground">
-            Schedule Your Service
+            Contact Us
           </h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
             Ready to get your SXS or UTV serviced? Contact us today to schedule an appointment 
